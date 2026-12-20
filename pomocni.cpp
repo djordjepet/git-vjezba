@@ -4,7 +4,9 @@
 int main()
 {
     int x = 5 +  4;
-    std:: cout << x;
+    std:: cout << x << std::endl;
+    int y = 6 + x;
+    std::cout << y << std::endl;
 
     return 0;
 }
