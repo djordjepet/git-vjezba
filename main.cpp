@@ -2,7 +2,8 @@
 
 int main()
 {
-    std::cout << "prva izmjena " << std::endl;
+    std::cout << "drugi folder za git vjezbu" << std::endl;
+
 
     return 0;
 }
