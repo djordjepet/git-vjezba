@@ -8,5 +8,6 @@ int main()
     int y = 6 + x;
     std::cout << y << "nije smijesno" << std::endl;
     std::cout << "issue ispravljen" << std::endl;
+    std::cout << "issue 5 fixed" << std::endl;
     return 0;
 }
